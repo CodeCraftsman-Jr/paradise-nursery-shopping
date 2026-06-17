@@ -1,0 +1,46 @@
+.about-us-container {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  color: #1b5e20;
+  margin-top: 20px;
+}
+
+.about-us-title {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.about-us-description, .about-us-mission {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.about-us-features {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feature-card {
+  flex: 1;
+  padding: 15px;
+  background: #f1f8e9;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #c8e6c9;
+}
+
+.feature-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: #33691e;
+}
